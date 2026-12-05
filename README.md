@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/components-v2-card)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Components V2` `Container` `Section` `Thumbnail` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Components V2` `Container` `Section` `Thumbnail` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `card.js` file inside the `commands` folder
