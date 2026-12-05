@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/components-v2-card)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Components V2` `Container` `Section` `Thumbnail` `Bot` `Code`
 
 ## 🚀 Setup
