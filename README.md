@@ -2,7 +2,7 @@
 
 > A /card slash command that shows a member card using the new Discord Components V2 layout: a container tinted with the member's role color, their name and avatar thumbnail, account creation date and server join date. The base of any modern-looking message without embeds.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/components-v2-card)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/components-v2-card)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Components V2` `Container` `Section` `Thumbnail` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`card.js`](card.js).
 أمر سلاش /card يعرض بطاقة عضو بتصميم Discord Components V2 الجديد: حاوية ملوّنة بلون رتبة العضو، اسمه وصورته مصغّرة، تاريخ إنشاء حسابه ودخوله للسيرفر. أساس أي رسالة بتصميم حديث بدون Embeds.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/components-v2-card/releases)
